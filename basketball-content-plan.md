@@ -13,6 +13,41 @@ Everything here can be filmed solo with just a phone on an outdoor court. No reb
 
 ---
 
+## 🔁 Filming Make Streaks With No Cuts (show your own rebounds)
+**Setup**
+- Use the **widest view** your phone has. Hoop, shooting spot and rebound area all in frame.
+- Phone on the **baseline, off to the side** (corner area), or **behind you at half court** angled up at the hoop.
+- Prop it up high enough that the rim isn't cut off.
+
+**Prove it's continuous**
+| Trick | Why It Works |
+|---|---|
+| Timer or stopwatch on screen | A clock that never jumps proves there are no cuts |
+| Count out loud after every make | Your voice keeps going with no breaks |
+| Speed it up (2x–4x in CapCut) instead of cutting | Short video, still one take. Add text "No cuts, sped up" |
+| Make counter on screen | Viewers stay to the end |
+| Show the miss at the end | A real miss makes the whole thing believable |
+
+**Drills where the rebound is quick:** Mikan drill, form shooting from 3–5 ft, bank shots from the block, free throws until you miss, elbow shots in a row (sprint back), "make it, chase it" threes.
+
+**Tip:** pick a side of the court where misses don't roll away (near the fence), and avoid windy days.
+
+**Hooks:** "No cuts. No rebounder. How many in a row?" · "Rebounding my own shots, watch the count 👀" · "Every make counted, sped up but zero cuts"
+
+---
+
+## 📷 Camera Settings (Tecno Camon 17)
+- **Rear camera, best video mode:** Camon 17 = **2K (1440p) 30fps** · Camon 17 Pro = **4K 30fps** · Camon 17P = **1080p 30fps**
+- For TikTok/Reels, **1080p 30fps** looks the same after upload and saves storage. Use 2K/4K if you want to crop or zoom in when editing.
+- **Always use the back camera.** The front camera is only 1080p and looks worse.
+- **Tap to focus on the hoop, then hold to lock focus and exposure** (AE/AF lock) so it doesn't keep refocusing.
+- **Turn off beauty/AI filters**, and turn on video stabilization if it's offered.
+- **Wipe the lens** before every session.
+- Only the Camon 17 Pro has an ultra-wide lens. On the other models, step the phone farther back to fit everything in.
+- **Upload settings:** turn on "Upload HD" in TikTok, and in Instagram turn on "Upload at highest quality". Edit in CapCut and export at 1080p 30fps.
+
+---
+
 ## 📅 30-Day Drill and Hook Plan
 
 ### Week 1: Prove You Can Play
